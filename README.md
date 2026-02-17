@@ -2,12 +2,12 @@
 My name is Litha Mkonwana. I am computer science honours student with a strong passion for growing and evovlving in the tech industry. My goal is to pursue a career as a cybersecurity professional and contribute to buildling a safer digital economy in South Africa.
 ## B. Education
 ### University of the Western Cape
-BSc in Computer Science
+**BSc in Computer Science**
 
 Completed: 2025
 
 ### Univerity of the Western Cape
-BSc (Honours) in Computer Science
+**BSc (Honours) in Computer Science**
 
 2026-Present
 ## C. Skills & Interests
